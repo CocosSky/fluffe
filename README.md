@@ -1,4 +1,4 @@
-# beginners
+# fluffe
 
 ![alternative text](/docs/banner.png)
 
