@@ -1,4 +1,4 @@
-# Infection
+# beginners
 
 ![alternative text](/docs/banner.png)
 
